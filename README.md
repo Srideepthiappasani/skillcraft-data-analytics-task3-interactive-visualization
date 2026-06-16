@@ -92,5 +92,5 @@ Successfully built an interactive Power BI dashboard that helps identify the key
 
 ###### Author
 
-Sriram Appasani
+Srideepthi Appasani
 
